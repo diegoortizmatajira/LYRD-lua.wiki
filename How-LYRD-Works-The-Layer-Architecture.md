@@ -1,5 +1,3 @@
-# How LYRD Works: The Layer Architecture
-
 [[Home]]
 
 

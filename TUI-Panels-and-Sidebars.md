@@ -1,5 +1,3 @@
-# TUI Panels and Sidebars
-
 [[Home]]
 
 

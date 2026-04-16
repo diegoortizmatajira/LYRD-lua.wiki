@@ -1,5 +1,3 @@
-# Core Features That Improve Your Workflow
-
 [[Home]]
 
 

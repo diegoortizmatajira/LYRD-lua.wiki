@@ -1,5 +1,3 @@
-# Why Use LYRD?
-
 [[Home]]
 
 

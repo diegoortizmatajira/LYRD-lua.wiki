@@ -1,5 +1,3 @@
-# Language Support
-
 [[Home]]
 
 
