@@ -1,6 +1,5 @@
 [[Home]]
 
-
 LYRD is built using a **layer system** - think of it like building blocks that
 you can stack together. Each layer adds a specific feature or capability to your
 editor.
