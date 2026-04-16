@@ -1,7 +1,7 @@
 [[Home]]
 
 
-### Prerequisites
+## Prerequisites
 
 - **Neovim 0.11.0 or higher**: LYRD requires a recent version of Neovim (uses
   native LSP config via `vim.lsp.enable()`)
@@ -13,7 +13,7 @@
 - **Node.js**: Required for many language servers
 - **Python 3**: Required for Python development and some plugins
 
-### Basic Installation
+## Basic Installation
 
 1. **Backup your existing Neovim configuration** (if you have one):
 
@@ -50,7 +50,7 @@
 6. **Restart Neovim**: After the initial installation completes, restart Neovim
    to ensure everything is loaded correctly.
 
-### Post-Installation
+## Post-Installation
 
 **Install Language Tools**:
 

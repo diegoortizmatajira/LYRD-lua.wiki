@@ -1,7 +1,7 @@
 [[Home]]
 
 
-### Smart Editor Basics
+## Smart Editor Basics
 
 **What it does**: Sets up Neovim with sensible defaults that professional
 developers expect.
@@ -23,7 +23,7 @@ developers expect.
 **Real-world benefit**: You spend less time on manual setup and more time
 writing code. The editor "just works" the way you expect it to.
 
-### Beautiful and Informative Interface
+## Beautiful and Informative Interface
 
 **What it does**: Provides a modern, clean interface with helpful visual
 feedback.
@@ -58,7 +58,7 @@ feedback.
 without cluttering your screen. The interface gets out of your way but provides
 information when you need it.
 
-### Intelligent Code Assistance
+## Intelligent Code Assistance
 
 **What it does**: Provides smart code completions, error detection, and code
 navigation for all supported languages.
@@ -91,7 +91,7 @@ navigation for all supported languages.
 pair programming partner, catching mistakes and suggesting improvements as you
 work.
 
-### Powerful Search and Navigation
+## Powerful Search and Navigation
 
 **What it does**: Helps you find files, code, and information quickly in large
 projects.
@@ -125,7 +125,7 @@ projects.
 anything you need in 2-3 keystrokes. No more hunting through directories or
 using grep commands.
 
-### Git Integration
+## Git Integration
 
 **What it does**: Brings Git version control directly into your editor.
 
@@ -154,7 +154,7 @@ using grep commands.
 effortless. You can review changes, create meaningful commits, and manage
 branches without breaking your concentration.
 
-### Testing Made Easy
+## Testing Made Easy
 
 **What it does**: Runs your tests and shows results directly in your editor.
 
@@ -190,7 +190,7 @@ branches without breaking your concentration.
 **Real-world benefit**: Testing becomes part of your normal workflow instead of
 a separate step. You catch bugs earlier and ship more reliable code.
 
-### Debugging
+## Debugging
 
 **What it does**: Lets you pause your code, inspect variables, and step through
 execution line by line.
@@ -228,7 +228,7 @@ execution line by line.
 takes minutes with a proper debugger. You understand your code better and fix
 bugs with confidence.
 
-### Task Automation
+## Task Automation
 
 **What it does**: Manages and runs all your project's build, test, and
 deployment tasks.
@@ -266,7 +266,7 @@ deployment tasks.
 manageable. You can build, test, and deploy with a few keystrokes instead of
 typing long commands.
 
-### AI-Powered Development
+## AI-Powered Development
 
 **What it does**: Integrates AI assistants to help you write, understand, and
 improve code.
@@ -315,7 +315,7 @@ improve code.
 fast coding, Avante for chat-based editing and questions, and Sidekick for full
 CLI AI tools — give you the right level of AI assistance for each task.
 
-### Code Snippets and Templates
+## Code Snippets and Templates
 
 **What it does**: Provides reusable code templates and file scaffolding.
 
@@ -350,7 +350,7 @@ CLI AI tools — give you the right level of AI assistance for each task.
 more time on the unique parts of your application. New files start with the
 right structure automatically.
 
-### Container and Cloud Development
+## Container and Cloud Development
 
 **What it does**: Integrates with Docker, Docker Compose, and Kubernetes for
 container-based development.
@@ -401,7 +401,7 @@ development. You can develop, test, and deploy containerized apps efficiently.
 Running a Docker Compose service or applying a Kubernetes manifest is as simple
 as triggering the run command on the file you are editing.
 
-### CI/CD Pipeline Support
+## CI/CD Pipeline Support
 
 **What it does**: Provides language server support and linting for CI/CD
 pipeline configuration files across major platforms.
@@ -430,7 +430,7 @@ pipeline configuration files across major platforms.
 faster and less error-prone. You get instant feedback on syntax issues and
 schema violations without waiting for a pipeline run to fail.
 
-### Interactive Programming (REPL)
+## Interactive Programming (REPL)
 
 **What it does**: Lets you run code interactively and see results immediately.
 
@@ -461,7 +461,7 @@ schema violations without waiting for a pipeline run to fail.
 learning new technologies. You get instant feedback on your code without context
 switching.
 
-### REST API Testing
+## REST API Testing
 
 **What it does**: Test HTTP APIs directly from your editor without external
 tools.
@@ -487,7 +487,7 @@ tools.
 code and test it immediately in the same window. Your API requests become
 documentation.
 
-### Database Management
+## Database Management
 
 **What it does**: Connect to databases, run queries, and manage data from your
 editor.
@@ -514,7 +514,7 @@ editor.
 can develop features that touch the database without constantly switching
 between tools.
 
-### Grammar Checking
+## Grammar Checking
 
 **What it does**: Checks your writing for grammar and style issues directly in
 the editor.
@@ -535,7 +535,7 @@ the editor.
 **Real-world benefit**: Your documentation, comments, and written content are
 polished without needing to copy text into an external grammar tool.
 
-### Static Website Development
+## Static Website Development
 
 **What it does**: Integrates with Hugo for static site generation workflows.
 
@@ -554,7 +554,7 @@ polished without needing to copy text into an external grammar tool.
 **Real-world benefit**: Static site development becomes as smooth as any other
 project type, with all Hugo commands accessible from your editor.
 
-### Internationalization (i18n)
+## Internationalization (i18n)
 
 **What it does**: Provides inline translation status and diagnostics for
 internationalized web applications.
@@ -583,7 +583,7 @@ internationalized web applications.
 becomes much less error-prone. You see the actual translated text right next to
 the keys in your code, catching issues before they reach users.
 
-### Development Server
+## Development Server
 
 **What it does**: Starts a local development server for previewing web projects
 directly from your editor.
@@ -612,7 +612,7 @@ directly from your editor.
 Start a live-reloading server with a single keybinding and iterate on your HTML,
 CSS, and JavaScript with immediate visual feedback.
 
-### Secret Scanning
+## Secret Scanning
 
 **What it does**: Scans your project for accidentally committed secrets,
 credentials, and API keys using TruffleHog.
@@ -640,7 +640,7 @@ credentials, and API keys using TruffleHog.
 within your editor. One keybinding triggers a full scan, and results land in
 your diagnostics list so you can fix them immediately.
 
-### Tmux Integration
+## Tmux Integration
 
 **What it does**: Seamless navigation and window management between Neovim and
 Tmux.
@@ -661,7 +661,7 @@ Tmux.
 **Real-world benefit**: If you use Tmux, the boundary between your editor and
 terminal disappears. Navigation feels like one unified environment.
 
-### Media and Images
+## Media and Images
 
 **What it does**: Embed and manage images directly from your editor.
 
@@ -680,7 +680,7 @@ terminal disappears. Navigation feels like one unified environment.
 **Real-world benefit**: Adding visual content to documentation becomes as simple
 as taking a screenshot and pasting it.
 
-### Neovide Support
+## Neovide Support
 
 **What it does**: Optimizes the experience when running Neovim inside the
 Neovide GUI client.
@@ -694,7 +694,7 @@ Neovide GUI client.
 **Real-world benefit**: If you prefer a graphical Neovim experience, LYRD
 automatically detects Neovide and applies appropriate settings.
 
-### VSCode Compatibility
+## VSCode Compatibility
 
 **What it does**: Provides a compatibility mode for running LYRD layers inside
 VSCode's Neovim extension.

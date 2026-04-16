@@ -5,7 +5,7 @@ LYRD provides a set of integrated TUI panels that give you an IDE-like layout
 entirely within the terminal. Each panel can be toggled independently and
 coexists with your editing buffers.
 
-### File Tree
+## File Tree
 
 ![File Tree Panel](docs/images/file-tree-panel.png)
 
@@ -22,7 +22,7 @@ indicators, diagnostics, and bookmarks in the sign column.
 - Filters out `.git`, `node_modules`, `bin`, `obj` by default
 - Opens the file and closes the tree on selection
 
-### File Explorer
+## File Explorer
 
 ![File Explorer](docs/images/file-explorer.png)
 
@@ -38,7 +38,7 @@ current window, a split, or a new tab.
 editing their names, delete by removing lines, and create new files by typing
 new entries. Changes are applied when you save the buffer.
 
-### Git UI
+## Git UI
 
 ![LazyGit](docs/images/lazy-git.png)
 ![Git Status Panel](docs/images/git-status-panel.png)
@@ -64,7 +64,7 @@ A comprehensive Git interface combining multiple tools:
 Also includes Git Flow commands for feature, release, and hotfix branch
 workflows.
 
-### Git Graph
+## Git Graph
 
 ![Git Graph](docs/images/git-chart.png)
 
@@ -78,7 +78,7 @@ LazyGit also includes an integrated commit graph accessible from its own UI.
 
 **Requires**: `tig` installed on the system.
 
-### Test Sidebar
+## Test Sidebar
 
 ![Test Sidebar](docs/images/tests-panel.png)
 
@@ -94,7 +94,7 @@ jumping to failing tests.
 - Toggle coverage display with nvim-coverage
 - Adapters for Python, Go, Rust, Java, .NET, C++, Lua, JavaScript (Jest, Vitest)
 
-### Tasks Panel (Overseer)
+## Tasks Panel (Overseer)
 
 ![Overseer Panel](docs/images/overseer-panel.png)
 
@@ -110,7 +110,7 @@ elapsed time.
 - Task output viewable inline or in a quickfix list
 - Custom task templates for Python, Java (Maven, Gradle), and .NET (Cake)
 
-### Debugging UI
+## Debugging UI
 
 ![Debugging Panels](docs/images/debug-panels.png)
 
@@ -131,7 +131,7 @@ nested structures, and the REPL accepts arbitrary expressions for evaluation
 during a paused session. Virtual text annotations from nvim-dap-virtual-text
 show variable values inline next to the source code.
 
-### Database Sidebar
+## Database Sidebar
 
 ![Database Panel](docs/images/database-panel.png)
 
@@ -148,7 +148,7 @@ formatting and Excel-like navigation.
 - Connection switching and management
 - Current database connection shown in the status line
 
-### Code Outline
+## Code Outline
 
 ![Code Outline](docs/images/outline-panel.png)
 
@@ -160,7 +160,7 @@ jumps to its location in the source. The outline updates as you edit and closes
 on selection by default. Positioned on the right side of the editor. Also
 integrates with Telescope for fuzzy symbol search across the document.
 
-### Search and Replace in Files
+## Search and Replace in Files
 
 ![Search and Replace](docs/images/replace-in-files-panel.png)
 
@@ -174,7 +174,7 @@ and replacements across your project or within the current file.
 - Scope to current file or entire project
 - Path filtering
 
-### Diagnostics Panel
+## Diagnostics Panel
 
 **Plugin**: trouble.nvim **Layer**: `layers/lsp.lua`
 
@@ -188,7 +188,7 @@ a filterable, navigable panel.
 - Virtual diagnostic lines toggle for inline multi-line diagnostic display
 - Telescope integration for fuzzy searching diagnostics
 
-### Quickfix List
+## Quickfix List
 
 **Plugin**: trouble.nvim **Layer**: `layers/lsp.lua`
 
@@ -196,7 +196,7 @@ An enhanced quickfix list powered by Trouble, providing a structured and
 navigable view of quickfix entries. Auto-populated by LSP diagnostics, build
 errors, search results, and task output.
 
-### Integrated Terminal
+## Integrated Terminal
 
 **Plugin**: toggleterm.nvim **Layer**: `layers/lyrd-ui.lua`
 
@@ -205,7 +205,7 @@ without losing session state. Supports multiple terminal instances that can be
 listed and switched between. Also serves as the backend for floating terminal
 applications like LazyGit, lazydocker, k9s, and tig.
 
-### AI Chat Panel
+## AI Chat Panel
 
 ![AI Chat Panel](docs/images/ai-panel.png)
 
@@ -217,7 +217,7 @@ and getting refactoring suggestions. Works with GitHub Copilot, and other AI
 providers. The panel shows a conversation history and can apply suggested
 changes directly to your buffers.
 
-### REPL Panel
+## REPL Panel
 
 **Plugins**: iron.nvim, NotebookNavigator.nvim, molten-nvim **Layer**:
 `layers/repl.lua`
@@ -229,7 +229,7 @@ markers, run them individually or in sequence, and move cells up or down.
 Currently supports Python (IPython/Python) with Jupyter notebook integration via
 jupytext.
 
-### REST Client
+## REST Client
 
 **Plugin**: kulala.nvim **Layer**: `layers/rest.lua`
 
@@ -239,7 +239,7 @@ statistics. Supports environment variables via `http-client.env.json` files,
 request inspection, curl import/export, and a scratchpad for quick one-off
 requests.
 
-### Containers and Kubernetes
+## Containers and Kubernetes
 
 **Plugins**: lazydocker (external), k9s (external) **Layers**:
 `layers/docker.lua`, `layers/kubernetes.lua`
@@ -257,7 +257,7 @@ losing state.
 
 **Requires**: `lazydocker` and/or `k9s` installed on the system.
 
-### Focus Mode
+## Focus Mode
 
 **Plugin**: twilight.nvim **Layer**: `layers/lyrd-ui.lua`
 
@@ -265,7 +265,7 @@ A toggle that dims all code outside the current context (function, block, or
 paragraph), drawing attention to the section you are actively editing. Useful
 for reducing visual noise when working in large files.
 
-### Local Configuration
+## Local Configuration
 
 ![Local Configuration](docs/images/local-settings-dialog.png)
 

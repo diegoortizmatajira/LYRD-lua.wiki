@@ -1,7 +1,7 @@
 [[Home]]
 
 
-### Local Configuration File
+## Local Configuration File
 
 LYRD allows you to customize settings without modifying the core files. Your
 personal configuration is stored in:
@@ -15,7 +15,7 @@ To edit your local configuration:
 1. Run the `LYRDEditLocalConfig` command in Neovim
 2. Or manually create/edit the file
 
-### Skipping Layers
+## Skipping Layers
 
 If you don't need certain features, you can skip loading specific layers. In
 your local config file:
@@ -44,7 +44,7 @@ return {
 
 Skipping unused layers reduces startup time and memory usage.
 
-### Customizing Keybindings
+## Customizing Keybindings
 
 While LYRD's default keybindings are well thought out, you can override them in
 your local config or add your own mappings directly in Neovim:
@@ -54,7 +54,7 @@ your local config or add your own mappings directly in Neovim:
 vim.keymap.set('n', '<your-key>', '<your-command>', { desc = 'Your description' })
 ```
 
-### AI Provider Configuration
+## AI Provider Configuration
 
 LYRD supports multiple AI providers. By default, it's configured for GitHub
 Copilot, but you can switch providers or disable AI features entirely.
@@ -63,13 +63,13 @@ To configure AI settings, you can modify the AI layer settings in your local
 configuration or check the `ai-dev.lua` layer for provider options (Copilot,
 Codeium, TabNine).
 
-### Theme Customization
+## Theme Customization
 
 LYRD comes with multiple themes. Use the `LYRDApplyNextTheme` command to cycle
 through themes, and `LYRDApplyCurrentTheme` to apply the current theme
 permanently.
 
-### Project-Specific Settings
+## Project-Specific Settings
 
 For project-specific configurations, you can create a `.nvim.lua` file in your
 project root with custom settings. This is useful for:
@@ -79,7 +79,7 @@ project root with custom settings. This is useful for:
 - Environment variables
 - Build configurations
 
-### Updating LYRD
+## Updating LYRD
 
 To update LYRD to the latest version:
 
@@ -93,7 +93,7 @@ Then in Neovim, update plugins:
 1. Run the `LYRDPluginsUpdate` command to update all plugins
 2. Restart Neovim
 
-### Troubleshooting
+## Troubleshooting
 
 **Plugins not loading?**
 
@@ -117,14 +117,14 @@ Then in Neovim, update plugins:
 - Install a Nerd Font and configure your terminal to use it
 - Check `:checkhealth` for icon-related issues
 
-### Getting Help
+## Getting Help
 
 - **In-editor help**: Run `LYRDSearchKeyMappings` to see buffer-specific keymaps
 - **Command palette**: Run `LYRDSearchCommands` to search all available commands
 - **Mason tools**: Run `LYRDToolManager` to manage language servers and tools
 - **Health check**: Run `:checkhealth LYRD` to diagnose issues
 
-### Learning Resources
+## Learning Resources
 
 **Start small**: Focus on learning a few commands at a time:
 

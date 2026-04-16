@@ -5,7 +5,7 @@ LYRD provides comprehensive support for many programming languages. Each
 language layer includes everything you need: syntax highlighting, code
 completion, error detection, formatting, debugging, and testing.
 
-### Python
+## Python
 
 **What you get**:
 
@@ -31,7 +31,7 @@ completion, error detection, formatting, debugging, and testing.
 **Perfect for**: Web development, data science, scripting, automation, machine
 learning
 
-### JavaScript/TypeScript and Web Development
+## JavaScript/TypeScript and Web Development
 
 **What you get**:
 
@@ -62,7 +62,7 @@ learning
 **Perfect for**: Frontend development, full-stack JavaScript, Node.js
 applications, modern web frameworks (React, Vue, Angular, Svelte)
 
-### Java
+## Java
 
 **What you get**:
 
@@ -87,7 +87,7 @@ applications, modern web frameworks (React, Vue, Angular, Svelte)
 **Perfect for**: Enterprise applications, Spring Boot, Android development,
 backend services
 
-### .NET (C Sharp, F Sharp, VB.NET)
+## .NET (C Sharp, F Sharp, VB.NET)
 
 **What you get**:
 
@@ -114,7 +114,7 @@ backend services
 **Perfect for**: Web APIs, microservices, desktop applications, game development
 with Unity
 
-### Go
+## Go
 
 **What you get**:
 
@@ -138,7 +138,7 @@ with Unity
 **Perfect for**: Microservices, command-line tools, cloud applications,
 concurrent systems
 
-### Rust
+## Rust
 
 **What you get**:
 
@@ -161,7 +161,7 @@ concurrent systems
 **Perfect for**: Systems programming, WebAssembly, CLI tools,
 performance-critical applications
 
-### C and C++
+## C and C++
 
 **What you get**:
 
@@ -183,7 +183,7 @@ performance-critical applications
 **Perfect for**: Systems programming, game development, embedded systems,
 performance-critical code
 
-### Kotlin
+## Kotlin
 
 **What you get**:
 
@@ -195,7 +195,7 @@ performance-critical code
 **Perfect for**: Android development, Spring Boot with Kotlin, multiplatform
 projects
 
-### Bash
+## Bash
 
 **What you get**:
 
@@ -205,7 +205,7 @@ projects
 
 **Perfect for**: Shell scripting, automation, DevOps workflows
 
-### PHP
+## PHP
 
 **What you get**:
 
@@ -215,7 +215,7 @@ projects
 
 **Perfect for**: PHP applications, Laravel projects, backend web development
 
-### Pascal
+## Pascal
 
 **What you get**:
 
@@ -224,7 +224,7 @@ projects
 
 **Perfect for**: Legacy Pascal projects, Free Pascal development
 
-### LaTeX
+## LaTeX
 
 **What you get**:
 
@@ -245,7 +245,7 @@ projects
 **Perfect for**: Academic papers, theses, technical documentation, scientific
 publishing
 
-### SQL
+## SQL
 
 **What you get**:
 
@@ -276,7 +276,7 @@ publishing
 **Perfect for**: Database development, data analysis, query authoring across
 multiple SQL engines
 
-### Other Languages
+## Other Languages
 
 **Lua**:
 
